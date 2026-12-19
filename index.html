@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MoodBehindTheScreen</title>
+<meta name="claude:search" content="MoodBehindTheScreen is an emotional discovery website for students and young people. It has a ten-question quiz with a creative personality result, a daily mood check-in, a mood journal, a feelings wall, a music-and-mood reader, random reflection questions and daily quotes. Dark purple, lavender and pink glowing design, like a wellbeing or personality-quiz app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles" id="pts" aria-hidden="true"></div>
+<nav><div class="wrap"><a class="logo" href="#top">Mood<b>Behind</b><span>TheScreen</span></a>
+<div class="links"><a href="#discover">Discover</a><a href="#quiz">Quiz</a><a href="#mood">Mood</a><a href="#lab">Lab</a><a href="#wall">Wall</a><a href="#journal">Journal</a></div></div></nav>
+
+<header class="hero" id="top"><div class="aurora"></div>
+<div class="wrap"><div>
+<h1>What’s Really Going On Behind Your Screen?</h1>
+<p class="intro">You spend hours behind a screen. But how much do you know about what’s happening inside you?</p>
+<button class="btn pulse" id="start">Discover Your Hidden Side ✨</button></div>
+<div class="stage" aria-hidden="true"><div class="phone"><div class="pal big"></div></div>
+<span class="bub" style="top:6%;left:8%;--t:5s">💭</span><span class="bub" style="top:18%;right:2%;--t:6s;--d:.8s">💜</span>
+<span class="bub" style="bottom:22%;left:0;--t:7s;--d:1.2s">🌙</span><span class="bub" style="bottom:6%;right:10%;--t:5.5s;--d:.4s">💬</span></div></div></header>
+
+<section id="discover"><div class="wrap">
+<h2>What you’ll discover</h2><p class="sub">Four doors. No right answers. Just you.</p>
+<div class="cards">
+<div class="glass"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Hidden emotions</h3><p>The feelings you hide, even from yourself.</p></div>
+<div class="glass"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg></span><h3>Online you</h3><p>Who you become when the screen lights up.</p></div>
+<div class="glass"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></svg></span><h3>Unsaid things</h3><p>What you think but never send.</p></div>
+<div class="glass"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></span><h3>Your mood sound</h3><p>What your playlist says about your heart.</p></div></div>
+<div class="quote"><q id="qt"></q><button class="ghost" id="nq">New quote 🔄</button></div>
+</div></section>
+
+<section id="quiz"><div class="wrap">
+<h2 style="text-align:center">The Behind-the-Screen Quiz</h2><p class="sub" style="margin-inline:auto;text-align:center">10 questions · 5 categories · go with your gut. For self-reflection and fun, not a diagnosis.</p>
+<div class="qbox" id="qbox"></div></div></section>
+
+<section id="mood"><div class="wrap">
+<h2>How do you feel right now?</h2><p class="sub">Tap an orb for your daily check-in. We’ll remember your week.</p>
+<div class="pal sm"></div><div class="orbs" id="orbs"></div><div class="reply" id="mreply" aria-live="polite">Pick the orb that matches today.</div>
+<div class="week" id="week"></div><div class="hist" id="hist"></div>
+<div class="chal"><div class="streak" id="streak"></div><strong>Today’s challenge</strong><p id="chp"></p><button class="btn" id="chb">I did it ✓</button></div></div></section>
+
+<section id="lab"><div class="wrap">
+<h2>The Curiosity Lab</h2><p class="sub">Two small experiments.</p>
+<div class="lab"><div class="panel p1"><h3>Random question 🎲</h3><div class="rq" id="rq">Press the button for a question that makes you think.</div><button class="btn" id="rb">Ask me something</button></div>
+<div class="panel p2"><h3>Your music, your mood 🎵</h3><div class="genres" id="genres"></div><p id="mread" aria-live="polite" style="min-height:5rem">Pick what you listen to most.</p></div></div></div></section>
+
+<section id="wall"><div class="wrap">
+<h2>The Feelings Wall</h2><p class="sub">Write a feeling. No name. Notes stay on this device, with a few starters from others.</p>
+<div class="wallform"><label class="sr" for="wt">Your anonymous feeling</label><textarea id="wt" maxlength="160" placeholder="Something you’ve been carrying…"></textarea><button class="btn" id="wp">Post it anonymously</button></div>
+<div class="notes" id="notes"></div></div></section>
+
+<section id="journal"><div class="wrap">
+<h2>Your Private Journal</h2><p class="sub">Only on your device. Write, save, breathe.</p>
+<div class="paper"><div class="prompt" id="jp"></div><label class="sr" for="jt">Journal entry</label><textarea id="jt" placeholder="Start writing…"></textarea>
+<div style="margin-top:.8rem;display:flex;gap:.6rem;flex-wrap:wrap"><button class="btn" id="js">Save entry</button><button class="ghost" id="jn">New prompt</button></div></div>
+<div class="entries" id="entries"></div></div></section>
+
+<footer>MoodBehindTheScreen · For reflection, not diagnosis. If you feel unsafe or very low for a long time, talk to someone you trust or a professional.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
